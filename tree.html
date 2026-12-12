@@ -20,7 +20,10 @@ h1{font-size:1.4rem;margin:8px 0 4px;letter-spacing:-.01em}
 .bar i{display:block;height:100%;background:var(--pri);width:0;transition:width .25s}
 .meta{display:flex;justify-content:space-between;color:var(--mute);font-size:.9rem;gap:8px;flex-wrap:wrap}
 .stage{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:12px 0;padding:8px}
+.image-wrap{position:relative;line-height:0;overflow:hidden;border-radius:6px}
 .stage img{display:block;width:100%;height:auto;border-radius:6px;cursor:zoom-in}
+/* 사진은 자르지 않고, 원본 스캔의 왼쪽 상단 식별 번호 영역만 덮는다. */
+.number-cover{position:absolute;z-index:2;left:0;top:0;width:15%;height:14%;pointer-events:none;background:linear-gradient(to bottom,#86aabd 0 24%,#dedede 24% 100%)}
 .row{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
 input[type=text]{flex:1 1 200px;min-width:0;font:inherit;font-size:1.1rem;padding:12px 14px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 input[type=text]:focus{outline:none;border-color:var(--pri)}
@@ -52,6 +55,7 @@ button:disabled{opacity:.45;cursor:default}
 .chk{display:inline-flex;gap:6px;align-items:center;margin:8px 0;color:var(--mute)}
 .hidden{display:none}
 #zoom{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out;padding:8px}
+#zoom .image-wrap{position:relative;max-width:100%;max-height:100%}
 #zoom img{max-width:100%;max-height:100%}
 @media (max-width:520px){.grid{grid-template-columns:repeat(10,1fr)}}
 </style>
@@ -64,7 +68,7 @@ button:disabled{opacity:.45;cursor:default}
 <section id="quiz">
   <div class="meta"><span id="pos"></span><span id="stat"></span></div>
   <div class="bar"><i id="bar"></i></div>
-  <div class="stage"><img id="img" alt="수목 사진"></div>
+  <div class="stage"><div class="image-wrap"><img id="img" alt="수목 사진"><i class="number-cover" aria-hidden="true"></i></div></div>
   <div class="row">
     <input type="text" id="ans" placeholder="나무 이름 입력" autocomplete="off" autocapitalize="off" spellcheck="false">
     <button id="check">정답 확인</button>
@@ -106,7 +110,7 @@ button:disabled{opacity:.45;cursor:default}
   </div>
 </section>
 </main>
-<div id="zoom"><img alt="확대 사진"></div>
+<div id="zoom"><div class="image-wrap"><img alt="확대 사진"><i class="number-cover" aria-hidden="true"></i></div></div>
 
 <script>
 const NAMES=["리기다소나무", "참싸리", "보리밥나무", "산철쭉", "마가목", "나무수국", "일본잎갈나무", "화백", "버드나무", "은사시나무", "고로쇠나무", "후박나무", "참느릅나무", "붉가시나무", "개비자나무", "붉은병꽃나무", "산뽕나무", "벚나무", "떡갈나무", "가죽나무", "자귀나무", "굴참나무", "가문비나무", "비자나무", "산딸나무", "서어나무", "물푸레나무", "회화나무", "신갈나무", "보리수나무", "가시나무", "물오리나무", "이팝나무", "개암나무", "함박꽃나무", "좀작살나무", "팽나무", "일본목련", "상수리나무", "밤나무", "갯버들", "이대", "구실잣밤나무", "참식나무", "조팝나무", "층층나무", "느티나무", "비목나무", "왕대", "병꽃나무"];
@@ -220,13 +224,15 @@ function noteRender(){
   const box=$('ncards');box.innerHTML='';
   list.forEach(k=>{
     const d=document.createElement('div');d.className='ncard';
+    const iw=document.createElement('div');iw.className='image-wrap';
     const im=document.createElement('img');im.src=IMGS[k];im.alt=(k+1)+'번 사진';
+    const cover=document.createElement('i');cover.className='number-cover';cover.setAttribute('aria-hidden','true');
     im.onclick=()=>{$('zoom').querySelector('img').src=IMGS[k];$('zoom').style.display='flex';};
     const row=document.createElement('div');
     const no=document.createElement('span');no.textContent=(k+1)+'번';
     const nm=document.createElement('span');nm.className='nm'+($('veil').checked?' veil':'');nm.textContent=NAMES[k];
     nm.onclick=()=>nm.classList.remove('veil');
-    row.append(no,nm);d.append(im,row);box.appendChild(d);
+    iw.append(im,cover);row.append(no,nm);d.append(iw,row);box.appendChild(d);
   });
   $('noteRetry').disabled=!list.length;$('noteClear').disabled=!list.length;
 }
