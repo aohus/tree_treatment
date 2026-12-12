@@ -128,7 +128,12 @@ const COVERS={
   31:[5,4,16,10],32:[2,2,16,11],34:[1,4,12,10],38:[8,5,13,11],
   44:[1,6,13,9],46:[3,6,13,9],47:[8,6,17,9],49:[14,6,13,11]
 };
-let order=[...Array(50).keys()];
+function shuffled(list){
+  const result=[...list];
+  for(let a=result.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[result[a],result[b]]=[result[b],result[a]];}
+  return result;
+}
+let order=shuffled([...Array(50).keys()]);
 let idx=0;
 let state={}; // itemIndex -> {ok:boolean, revealed:boolean}
 const $=id=>document.getElementById(id);
@@ -190,7 +195,7 @@ function check(){
   const i=order[idx];
   const t=$('ans').value;
   if(!norm(t))return;
-  saveCurrentAnswer();
+  const ok=saveCurrentAnswer();
   render();
   if(ok)setTimeout(()=>{if(idx<order.length-1&&document.activeElement===document.body||true){}},0);
 }
@@ -206,10 +211,10 @@ $('reveal').onclick=()=>{const i=order[idx];if(!(state[i]&&state[i].ok)){state[i
 $('prev').onclick=()=>{if(idx>0){idx--;render();}};
  $('next').onclick=()=>{saveCurrentAnswer();if(idx<order.length-1){idx++;render();}};
 $('shuffle').onclick=()=>{
-  for(let a=order.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[order[a],order[b]]=[order[b],order[a]];}
+  order=shuffled(order);
   idx=0;render();
 };
-function reset(list){order=list;idx=0;state={};render();}
+function reset(list){order=shuffled(list);idx=0;state={};render();}
 $('restart').onclick=()=>{if(confirmReset())reset([...Array(50).keys()]);};
 function confirmReset(){return true;}
 $('finish').onclick=showResult;
