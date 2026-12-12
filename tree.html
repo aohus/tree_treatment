@@ -185,8 +185,13 @@ function saveCurrentAnswer(){
   const i=order[idx];
   const t=$('ans').value;
   if(!norm(t))return false;
-  const ok=norm(t)===norm(NAMES[i]);
   const prev=state[i]||{};
+  if(prev && prev.ok===false){
+    state[i]={...prev,text:t,tries:(prev.tries||0)+1};
+    noteUpdate(i,false);
+    return false;
+  }
+  const ok=norm(t)===norm(NAMES[i]);
   state[i]={ok,text:t,revealed:false,tries:(prev.tries||0)+1};
   noteUpdate(i,ok);
   return ok;
