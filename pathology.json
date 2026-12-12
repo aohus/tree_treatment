@@ -199,7 +199,7 @@
     "flag": true,
     "visual_required": false,
     "review_note": "일회성 비생물적 피해는 이후 새 생장에 영향을 주지 않을 수 있으므로 ③도 가능하다.",
-    "excluded": true
+    "excluded": false
   },
   {
     "id": 13,
@@ -369,7 +369,7 @@
     "flag": true,
     "visual_required": false,
     "review_note": "②와 ③ 모두 비생물적 요인만 포함한다.",
-    "excluded": true
+    "excluded": false
   },
   {
     "id": 23,
@@ -403,7 +403,7 @@
     "flag": true,
     "visual_required": false,
     "review_note": "균류인 Taphrina도 새잎의 오갈·비틀림 등을 일으킬 수 있어 ④도 가능하다.",
-    "excluded": true
+    "excluded": false
   },
   {
     "id": 25,

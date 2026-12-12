@@ -218,7 +218,8 @@
     "flag": false,
     "visual_required": true,
     "review_note": "",
-    "excluded": true
+    "excluded": false,
+    "questionImage": "assets/physiology/q13.png"
   },
   {
     "id": 14,
@@ -303,7 +304,8 @@
     "flag": false,
     "visual_required": true,
     "review_note": "",
-    "excluded": true
+    "excluded": false,
+    "questionImage": "assets/physiology/q18.png"
   },
   {
     "id": 19,
@@ -555,10 +557,11 @@
     "answer": 2,
     "explanation": "해설\n5월 중순은 봄 개엽·신장 생장에 저장 탄수화물을 대량으로 써서 설탕(A)과 전분(B)이 모두 크게 낮아지는 시기다(원본\n정답).\n① 오답 — 내한성에는 가용성 당(설탕)이 기여 – 세포액 농도↑, 어는점↓.\n② 오답 — 여름(6-8월)에는 전분(B)이 설탕보다 훨씬 많다.\n③ 정답 — 정답.\n④ 오답 — 반대 – 가을 이후 전분이 분해되어 설탕이 증가한다.\n핵심\n계절 패턴: 여름 전분 축적 → 가을·겨울 전분 → 당 전환(내한성) → 봄 개엽에 소비(최저) → 여름 다시 축적.\n심화\n그래프 수치상 전분(B)의 최저값은 2월(0.0)이고 5월은 0.2로, 엄밀히는 “두 성분이 동시에 최소”는 5월이 아니라 “합계가 최소”인\n시기로 읽어야 한다. 다른 보기가 모두 명백히 틀려 ③이 정답이다.",
     "page": 17,
-    "flag": false,
+    "flag": true,
     "visual_required": true,
-    "review_note": "",
-    "excluded": true
+    "review_note": "그래프의 두 성분 각각의 최저 시점과 합계 최저 시점은 일치하지 않을 수 있다. 원본 정답 ③은 유지하되 이 한계를 제출 후 참고한다.",
+    "excluded": false,
+    "questionImage": "assets/physiology/q33.png"
   },
   {
     "id": 34,
@@ -575,7 +578,8 @@
     "flag": false,
     "visual_required": true,
     "review_note": "",
-    "excluded": true
+    "excluded": false,
+    "questionImage": "assets/physiology/q34.png"
   },
   {
     "id": 35,
@@ -643,7 +647,8 @@
     "flag": false,
     "visual_required": true,
     "review_note": "",
-    "excluded": true
+    "excluded": false,
+    "questionImage": "assets/physiology/q38.png"
   },
   {
     "id": 39,
@@ -677,7 +682,8 @@
     "flag": false,
     "visual_required": true,
     "review_note": "",
-    "excluded": true
+    "excluded": false,
+    "questionImage": "assets/physiology/q40.png"
   },
   {
     "id": 41,
@@ -694,7 +700,8 @@
     "flag": false,
     "visual_required": true,
     "review_note": "",
-    "excluded": true
+    "excluded": false,
+    "questionImage": "assets/physiology/q41.png"
   },
   {
     "id": 42,

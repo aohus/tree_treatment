@@ -14,7 +14,7 @@
     "flag": true,
     "visual_required": false,
     "review_note": "②와 ③ 모두 틀린 설명이다. 전토층은 일반적으로 A·E·B층이며 C층을 포함하지 않는다.",
-    "excluded": true
+    "excluded": false
   },
   {
     "id": 2,
@@ -31,7 +31,7 @@
     "flag": true,
     "visual_required": false,
     "review_note": "석고는 일반적인 화성암 주요 조암광물이 아니다. 운모 종류도 특정되지 않아 단일 정답을 확정하기 어렵다.",
-    "excluded": true
+    "excluded": false
   },
   {
     "id": 3,
@@ -473,7 +473,7 @@
     "flag": true,
     "visual_required": false,
     "review_note": "②뿐 아니라 ③도 일반적인 토양 진균의 특성에 부합할 수 있다.",
-    "excluded": true
+    "excluded": false
   },
   {
     "id": 29,
