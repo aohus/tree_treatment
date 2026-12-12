@@ -25,6 +25,7 @@ h1{font-size:1.4rem;margin:8px 0 4px;letter-spacing:-.01em}
 /* 사진은 자르지 않고, 원본 스캔의 왼쪽 상단 식별 번호 영역만 덮는다. */
 .number-cover{position:absolute;z-index:2;left:0;top:0;width:15%;height:20%;pointer-events:none;background:linear-gradient(to bottom,#86aabd 0 20%,#dedede 20% 100%)}
 .row{display:flex;gap:8px;margin:12px 0;flex-wrap:wrap}
+a.back-link{display:inline-block;color:var(--pri);text-decoration:none;margin-bottom:4px;font-family:system-ui,-apple-system,sans-serif}
 input[type=text]{flex:1 1 200px;min-width:0;font:inherit;font-size:1.1rem;padding:12px 14px;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
 input[type=text]:focus{outline:none;border-color:var(--pri)}
 button{font:inherit;padding:11px 18px;border-radius:8px;border:2px solid var(--pri);background:var(--pri);color:var(--priink);cursor:pointer}
@@ -62,6 +63,7 @@ button:disabled{opacity:.45;cursor:default}
 </head>
 <body>
 <main>
+<a class="back-link" href="index.html">← 과목 선택</a>
 <h1>수목 50종 식별 시험</h1>
 <p class="sub">사진을 보고 나무 이름을 입력한 뒤 정답을 확인하세요.</p>
 
@@ -174,14 +176,21 @@ function drawGrid(){
     g.appendChild(b);
   });
 }
-function check(){
+function saveCurrentAnswer(){
   const i=order[idx];
   const t=$('ans').value;
-  if(!norm(t))return;
+  if(!norm(t))return false;
   const ok=norm(t)===norm(NAMES[i]);
   const prev=state[i]||{};
   state[i]={ok,text:t,revealed:false,tries:(prev.tries||0)+1};
   noteUpdate(i,ok);
+  return ok;
+}
+function check(){
+  const i=order[idx];
+  const t=$('ans').value;
+  if(!norm(t))return;
+  saveCurrentAnswer();
   render();
   if(ok)setTimeout(()=>{if(idx<order.length-1&&document.activeElement===document.body||true){}},0);
 }
@@ -195,7 +204,7 @@ $('ans').addEventListener('keydown',e=>{
 });
 $('reveal').onclick=()=>{const i=order[idx];if(!(state[i]&&state[i].ok)){state[i]={ok:false,revealed:true,text:$('ans').value};noteUpdate(i,false);}render();};
 $('prev').onclick=()=>{if(idx>0){idx--;render();}};
-$('next').onclick=()=>{if(idx<order.length-1){idx++;render();}};
+ $('next').onclick=()=>{saveCurrentAnswer();if(idx<order.length-1){idx++;render();}};
 $('shuffle').onclick=()=>{
   for(let a=order.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[order[a],order[b]]=[order[b],order[a]];}
   idx=0;render();
