@@ -1,5 +1,5 @@
 'use strict';
-const $=id=>document.getElementById(id), names={pesticide:'농약학',soil:'토양학',physiology:'수목생리학',pathology:'수목병리학',management:'수목관리학',entomology:'수목해충학'}, params=new URLSearchParams(location.search), key=params.get('subject')||'pesticide', nums='①②③④⑤';
+const $=id=>document.getElementById(id), names={pesticide:'농약학',management:'수목관리학'}, params=new URLSearchParams(location.search), key=params.get('subject')||'pesticide', nums='①②③④⑤';
 let bank=[],pool=[],items=[],answers=[],pos=0,count=0,started=0,revealed=false;
 function el(tag,t,cls){const e=document.createElement(tag);e.textContent=t;if(cls)e.className=cls;return e}
 function show(id){for(const k of ['setup','quiz','result','study'])$(k).hidden=k!==id;window.scrollTo(0,0)}
