@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "콩과 낙엽관목. 분홍색 나비 모양 꽃과 잎·꽃차례를 함께 관찰한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-01.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.16",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "참싸리"
+  },
+  {
+    "id": 2,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "진달래과 낙엽관목. 꽃과 잎이 함께 나타나는 모습과 가지 끝의 잎 배열을 관찰한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-02.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.16",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "산철쭉"
+  },
+  {
+    "id": 3,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "참나무과 상록교목. 잎 뒷면의 황금빛 비늘털과 잣처럼 생긴 열매가 특징이다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-03.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.16",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "구실잣밤나무"
+  },
+  {
+    "id": 4,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "작살나무속. 보랏빛 구슬 모양 열매가 특징이며 꽃차례와 잎의 형질도 함께 비교한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-04.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.17",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "좀작살나무"
+  },
+  {
+    "id": 5,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "잎 기부의 3출맥과 익으면 주황색 등으로 변하는 핵과를 확인한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-05.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.17",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "팽나무"
+  },
+  {
+    "id": 6,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "소나무과 상록침엽교목. 침엽 및 아래로 달리는 구과를 확인한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-06.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.17",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "가문비나무"
+  },
+  {
+    "id": 7,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "측백나무과 상록침엽교목. 잎 뒷면의 W자형 기공선이 감별 단서이다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-07.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.18",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "화백"
+  },
+  {
+    "id": 8,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "버드나무과 낙엽관목. 개울가에서 자라고 솜털이 많은 버들강아지(꽃이삭)가 특징이다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-08.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.18",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "갯버들"
+  },
+  {
+    "id": 9,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "녹나무과 상록교목. 가지 끝에 잎이 모이고 꽃차례가 나타나는 모습이 단서이다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-09.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.18",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "후박나무"
+  },
+  {
+    "id": 10,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "주목과 상록침엽교목. 단단한 잎과 뒷면의 두 줄 기공대, 육질 종자 구조를 관찰한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-10.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.19",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "비자나무"
+  },
+  {
+    "id": 11,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "참나무과 상록교목. 잎의 모양 및 톱니, 잎 뒷면을 관찰한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-11.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.19",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "가시나무"
+  },
+  {
+    "id": 12,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "참나무과 낙엽교목. 잎 뒷면 회백색 및 두꺼운 코르크층의 수피가 감별 단서이다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-12.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.19",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "굴참나무"
+  },
+  {
+    "id": 13,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "층층나무과 낙엽교목. 흰색 꽃처럼 보이는 총포편과 붉은 열매가 특징이다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-13.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.20",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "산딸나무"
+  },
+  {
+    "id": 14,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "느릅나무과 낙엽교목. 잎 톱니, 수형, 가지에 달리는 작은 핵과 등을 관찰한다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-14.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.20",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "느티나무"
+  },
+  {
+    "id": 15,
+    "question": "사진에 해당하는 수목의 이름은?",
+    "choices": [],
+    "answer": null,
+    "explanation": "벼과 대나무류. 굵은 줄기와 뚜렷한 마디의 이중 고리 등이 감별 단서이다.",
+    "excluded": false,
+    "flag": "사진 식별(보기 보충)",
+    "review_note": "복원 PDF의 실제 수목 사진 영역만 사용. 4지선다 보기는 식별 연습을 위해 새로 구성.",
+    "visual_required": true,
+    "images": [
+      "images/tree-15.jpg"
+    ],
+    "kind": "short_answer",
+    "source": "기출문제_복원.pdf p.20",
+    "topic": "수목 사진 동정",
+    "answer_basis": "기존 복기 수종명",
+    "recalled_answer": null,
+    "variants": [],
+    "answer_text": "왕대"
+  }
+]

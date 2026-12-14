@@ -1,0 +1,74 @@
+{
+  "version": "2026-12-14-recall-v1",
+  "title": "수목치료기술자 18기 기출 복기",
+  "exam_key": "recall_18",
+  "subjects": [
+    {
+      "key": "management",
+      "name": "수목관리학",
+      "total": 10,
+      "scored": 10,
+      "review": 0,
+      "file": "data/management.json"
+    },
+    {
+      "key": "pesticide",
+      "name": "농약학",
+      "total": 9,
+      "scored": 9,
+      "review": 0,
+      "file": "data/pesticide.json"
+    },
+    {
+      "key": "tree",
+      "name": "수목학",
+      "total": 15,
+      "scored": 15,
+      "review": 0,
+      "file": "data/tree.json"
+    },
+    {
+      "key": "soil",
+      "name": "토양학",
+      "total": 14,
+      "scored": 8,
+      "review": 6,
+      "file": "data/soil.json"
+    },
+    {
+      "key": "pathology",
+      "name": "수목병리학",
+      "total": 12,
+      "scored": 11,
+      "review": 1,
+      "file": "data/pathology.json"
+    },
+    {
+      "key": "entomology",
+      "name": "수목해충학",
+      "total": 10,
+      "scored": 10,
+      "review": 0,
+      "file": "data/entomology.json"
+    },
+    {
+      "key": "physiology",
+      "name": "수목생리학",
+      "total": 15,
+      "scored": 14,
+      "review": 1,
+      "file": "data/physiology.json"
+    },
+    {
+      "key": "abiotic",
+      "name": "비생물적피해론",
+      "total": 11,
+      "scored": 9,
+      "review": 2,
+      "file": "data/abiotic.json"
+    }
+  ],
+  "answer_index_base": 0,
+  "notes": "공식 시험지가 아닌 복기 기반 학습 자료. 기존 모의고사와 별도. 채점 가능한 문항을 먼저 배치하고 미확정 참고 문항을 뒤에 배치.",
+  "image_base": "package root"
+}

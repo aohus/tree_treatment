@@ -1,0 +1,239 @@
+[
+  {
+    "id": 1,
+    "question": "솔잎혹파리의 월동태는?",
+    "choices": [
+      "알",
+      "유충",
+      "번데기",
+      "성충"
+    ],
+    "answer": 1,
+    "explanation": "솔잎혹파리는 유충태로 지피물 아래 또는 토양에서 월동한다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.6",
+    "topic": "솔잎혹파리의 월동태는?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 2,
+    "question": "다음 중 외분비샘(외부샘)이 아닌 것은? 또는 성격이 다른 것은?",
+    "choices": [
+      "납샘",
+      "유인샘",
+      "독샘",
+      "측인후샘"
+    ],
+    "answer": 3,
+    "explanation": "납샘, 유인샘, 독샘은 분비물을 체외로 내보내는 외분비샘에 해당한다. 기존 복원 자료의 알라타체는 유약호르몬(JH)을 분비하는 내분비기관이다. 측인후샘의 정확한 명칭·강의 용어는 추가 확인이 필요하다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "사용자가 ④를 지정. ‘측인후샘’ 표기는 복기 그대로 보존, 정확한 학술 용어는 미확인.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.6",
+    "topic": "다음 중 외분비샘(외부샘)이 아닌 것은? 또는 성격이 다른 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": [
+      {
+        "question": "다음 중 외부샘이 아닌 것은?"
+      },
+      {
+        "question": "다음 중 성격이 다른 것은?"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "생물의 이명법 체계를 확립한 사람은?",
+    "choices": [
+      "다윈",
+      "멘델",
+      "린네",
+      "라마르크"
+    ],
+    "answer": 2,
+    "explanation": "린네는 이명법을 확립하였다. 학명은 속명과 종소명으로 구성된다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.6 및 보충 보기",
+    "topic": "생물의 이명법 체계를 확립한 사람은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 4,
+    "question": "곤충의 혈액순환계에 해당하는 것은?",
+    "choices": [
+      "폐쇄혈관계",
+      "개방혈관계",
+      "단일순환계",
+      "이중순환계"
+    ],
+    "answer": 1,
+    "explanation": "곤충은 개방혈관계이며 혈림프가 혈체강을 순환한다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "복기 정답 개방혈관계; 질문 재구성.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.6 및 보충 보기",
+    "topic": "곤충의 혈액순환계에 해당하는 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 5,
+    "question": "다음 중 빛을 이용해야 하는 해충 예찰 방법은?",
+    "choices": [
+      "유아등",
+      "수반트랩",
+      "성페로몬트랩",
+      "유인목"
+    ],
+    "answer": 0,
+    "explanation": "유아등(BL트랩)은 빛에 유인되는 곤충을 예찰한다. 수반트랩은 색에 대한 유인 등을 이용한다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.6",
+    "topic": "다음 중 빛을 이용해야 하는 해충 예찰 방법은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 6,
+    "question": "곤충의 날개와 다리를 움직이는 데 쓰이는 탄성 단백질은?",
+    "choices": [
+      "키틴-다당류",
+      "Resilin-탄성 단백질",
+      "밀랍",
+      "Sclerotin"
+    ],
+    "answer": 1,
+    "explanation": "레실린은 큐티클의 탄성 단백질로 관절의 탄성 에너지 저장과 회복에 관여한다. 실제 근수축을 일으키는 것은 액틴과 미오신이다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "사용자 복기 보기 순서와 불균일한 표기를 그대로 유지. ①, ②의 후반부는 보충.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.6",
+    "topic": "곤충의 날개와 다리를 움직이는 데 쓰이는 탄성 단백질은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 7,
+    "question": "다음 중 겹눈, 홑눈 등이 속한 감각기관은?",
+    "choices": [
+      "청각기관",
+      "후각기관",
+      "시각기관",
+      "미각기관"
+    ],
+    "answer": 2,
+    "explanation": "겹눈과 홑눈(단안, 유충의 측단안 포함)은 빛을 감지하는 시각기관이다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "‘눈, …’은 겹눈과 홑눈으로 보충; 정답 시각기관 복기.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14)",
+    "topic": "다음 중 겹눈, 홑눈 등이 속한 감각기관은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 8,
+    "question": "나방의 더듬이 모양은?",
+    "choices": [
+      "빗살모양",
+      "깃털모양",
+      "곤봉모양",
+      "실모양"
+    ],
+    "answer": 0,
+    "explanation": "나방의 더듬이는 종에 따라 빗살모양·깃털모양 등으로 나타난다. 이 복기 문항의 정답은 ①로 기록한다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "복기 정답 ①. 나방의 다양한 더듬이 형태 때문에 원래 질문의 세부 조건 미확인; 강의 복기형으로 채점.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.6",
+    "topic": "나방의 더듬이 모양은?",
+    "answer_basis": "사용자 추가 확정",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 9,
+    "question": "다음 곤충의 공통점은? 미국흰불나방, 갈색날개매미충, 꽃매미, 미국선녀나방",
+    "choices": [
+      "외래해충이다.",
+      "토착해충이다.",
+      "야행성 해충이다.",
+      "수피를 가해하는 해충이다."
+    ],
+    "answer": 0,
+    "explanation": "제시된 네 종은 국내에 유입되어 피해를 주는 외래해충으로 분류된다.",
+    "excluded": false,
+    "flag": "미확정·개념 학습",
+    "review_note": "주제만 복원.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.6",
+    "topic": "외래(침입) 해충 관련 문제",
+    "answer_basis": "사용자 추가 확정",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 10,
+    "question": "다음 중 완전변태를 하는 곤충의 발육 과정으로 옳은 것은?",
+    "choices": [
+      "알-유충-번데기-성충",
+      "알-약충-성충",
+      "알-성충-번데기-유충",
+      "유충-알-번데기-성충"
+    ],
+    "answer": 0,
+    "explanation": "완전변태 곤충은 알-유충-번데기-성충의 발육 과정을 거친다.",
+    "excluded": false,
+    "flag": "미확정·개념 학습",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.7",
+    "topic": "완전변태·불완전변태 관련 문제",
+    "answer_basis": "사용자 추가 확정",
+    "recalled_answer": null,
+    "variants": []
+  }
+]

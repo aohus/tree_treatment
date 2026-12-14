@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "question": "다음 중 수목병과 매개충의 연결이 바르지 않은 것은?",
+    "choices": [
+      "대추나무 빗자루병 - 마름무늬매미충",
+      "뽕나무 오갈병 - 마름무늬매미충",
+      "붉나무 빗자루병 - 담배장님노린재",
+      "오동나무 빗자루병 - 담배장님노린재"
+    ],
+    "answer": 2,
+    "explanation": "복원 자료에서 붉나무 빗자루병은 마름무늬매미충, 오동나무 빗자루병은 담배장님노린재로 연결한다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.4 및 사용자 수정",
+    "topic": "다음 중 수목병과 매개충의 연결이 바르지 않은 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 2,
+    "question": "파이토플라스마에 대한 설명으로 옳은 것은?",
+    "choices": [
+      "진핵생물에 속한다.",
+      "세포벽이 없다.",
+      "옥시테트라사이클린계 항생제에 내성이 있다.",
+      "일반적인 인공배지에서 쉽게 배양된다."
+    ],
+    "answer": 1,
+    "explanation": "세포벽이 없는 원핵생물로 식물의 사부에 기생하며 주로 흡즙성 곤충으로 전반된다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.4 및 사용자 수정",
+    "topic": "파이토플라스마에 대한 설명으로 옳은 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 3,
+    "question": "바이러스의 진단 방법으로 옳지 않은 것은?",
+    "choices": [
+      "전자현미경 관찰",
+      "혈청학적 검정",
+      "유전자 검정",
+      "인공배지 배양"
+    ],
+    "answer": 3,
+    "explanation": "바이러스는 살아 있는 기주 세포를 이용해 증식하며 일반 미생물 인공배지에서 배양하지 못한다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.4 및 사용자 수정",
+    "topic": "바이러스의 진단 방법으로 옳지 않은 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 4,
+    "question": "다음 중 녹병균의 포자 세대가 아닌 것은?",
+    "choices": [
+      "녹포자",
+      "여름포자",
+      "겨울포자",
+      "담자낭포자"
+    ],
+    "answer": 3,
+    "explanation": "녹병균의 전형적인 5개 포자 형태는 녹병정자, 녹포자, 여름포자, 겨울포자, 담자포자이다. 담자낭포자는 이 명칭에 해당하지 않는다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.4",
+    "topic": "다음 중 녹병균의 포자 세대가 아닌 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 5,
+    "question": "소나무재선충병 방제에 대한 설명 중 틀린 것은?",
+    "choices": [
+      "병에 걸린 수목은 치료가 가능하다.",
+      "병든 나무를 소각 및 훈증 등으로 처리한다.",
+      "저항성 품종을 육종한다.",
+      "예방을 위한 수간주사를 실시한다."
+    ],
+    "answer": 0,
+    "explanation": "통상적인 방제에서 발병목의 확실한 치료는 어렵다. 피해목 처리, 매개충 방제, 저항성 품종 연구·활용, 건전목 예방 나무주사 등을 적용한다. 실제 피해목 처리는 법령과 방제 지침을 따른다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "수간주사는 예방 목적임을 명확히 보충.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14)",
+    "topic": "소나무재선충병 방제에 대한 설명 중 틀린 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 6,
+    "question": "다음 중 묘포장에서 발생하는 병해가 아닌 것은?",
+    "choices": [
+      "균근",
+      "모잘록병",
+      "뿌리썩음병",
+      "뿌리혹선충 피해"
+    ],
+    "answer": 0,
+    "explanation": "균근은 일반적으로 식물의 뿌리와 균류의 유익한 공생관계이며 병해가 아니다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.5",
+    "topic": "다음 중 묘포장에서 발생하는 병해가 아닌 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 7,
+    "question": "다음 중 병과 방제방법이 잘못 연결된 것은?",
+    "choices": [
+      "느릅나무시들음병 - 토양훈증",
+      "참나무시들음병 - 끈끈이롤트랩",
+      "잣나무털녹병 - 중간기주 제거",
+      "모잘록병 - 배수 개선 및 토양소독"
+    ],
+    "answer": 0,
+    "explanation": "느릅나무시들음병은 감염목 처리, 매개 나무좀 방제, 뿌리접목 차단 등이 대표적이다. 참나무시들음병은 광릉긴나무좀의 매개를 줄이기 위한 끈끈이롤트랩이 활용된다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "①·② 복기, ③·④ 보충. 최신 사용자 지정 답을 복기 정답으로 적용.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.5",
+    "topic": "다음 중 병과 방제방법이 잘못 연결된 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 8,
+    "question": "다음 중 임업적 방제로 옳은 것은?",
+    "choices": [
+      "약제 살포",
+      "천적 이용",
+      "간벌",
+      "식물검역"
+    ],
+    "answer": 2,
+    "explanation": "간벌, 적지적수, 혼효림 조성 등 산림 조성·관리를 활용한 방제는 임업적 방제이다.",
+    "excluded": false,
+    "flag": "복기 기반 보충",
+    "review_note": "",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14)",
+    "topic": "다음 중 임업적 방제로 옳은 것은?",
+    "answer_basis": "기존 자료/복기 정답 및 지식 기반 보충",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 9,
+    "question": "병원체가 침입 시 이용하는 것이 아닌 것은?",
+    "choices": [
+      "효소",
+      "독소",
+      "물리적인 힘",
+      "다당류"
+    ],
+    "answer": 3,
+    "explanation": "시험의 전형적 분류에서 효소, 독소, 물리적 힘은 침입 또는 조직 손상에 관여한다. 다당류는 주요 직접 침입 수단으로 분류하지 않는다.",
+    "excluded": false,
+    "flag": "복원 PDF 확인",
+    "review_note": "복원 PDF의 선택지를 보존하고 강의 분류에 따른 출제 의도를 적용. 실제 정답 미표시.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "기출문제_복원.pdf p.4",
+    "topic": "병원체가 침입 시 이용하는 것이 아닌 것은?",
+    "answer_basis": "사용자 추가 확정",
+    "recalled_answer": null,
+    "variants": []
+  },
+  {
+    "id": 10,
+    "question": "다음 중 표징이 아닌 것은?",
+    "choices": [
+      "뿌리졸",
+      "균사",
+      "자낭구",
+      "분생포자각"
+    ],
+    "answer": 0,
+    "explanation": "병징은 수목의 반응(시들음·황화·괴사 등), 표징은 병원체 또는 그 구조(균사·자낭구·분생포자각·뿌리꼴균사다발 등)이다. 뿌리졸의 정확한 학술용어가 확인되지 않아 판정하지 않는다.",
+    "excluded": false,
+    "flag": "미확정·개념 학습",
+    "review_note": "사용자 지정 정답을 기록하되 용어 미확인으로 채점 제외. ‘표징이 아닌 것은’으로 최신 수정 반영.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.4",
+    "topic": "다음 중 표징이 아닌 것은?",
+    "answer_basis": "사용자 추가 확정",
+    "recalled_answer": "① 뿌리졸",
+    "variants": []
+  },
+  {
+    "id": 11,
+    "question": "다음 중 중간기주 제거로 방제할 수 없는 병은? 또는 단순림에서 발생하기 어려운 병은?",
+    "choices": [
+      "호두나무 탄저병",
+      "소나무 혹병",
+      "잣나무 털녹병",
+      "포플러 잎녹병"
+    ],
+    "answer": 0,
+    "explanation": "호두나무 탄저병은 중간기주가 필요하지 않으며 소나무 혹병·잣나무 털녹병·일부 포플러 잎녹병은 이종기생성 녹병이다. 첫 번째 질문이라면 ①이 성립한다. 두 번째는 중간기주 유무가 중요하며 단순림 자체가 발병 불가능을 보장하지 않고 ②~④가 복수로 해당할 수 있다. ‘단순림에서도 발생할 수 있는 병은?’이라면 ①이 출제 의도일 수 있다.",
+    "excluded": false,
+    "flag": "미확정·개념 학습",
+    "review_note": "질문 두 가지를 모두 기록. 실제 질문 미확정으로 채점 제외.",
+    "visual_required": false,
+    "images": [],
+    "kind": "multiple_choice",
+    "source": "사용자 추가 복기(2026-12-14)",
+    "topic": "다음 중 중간기주 제거로 방제할 수 없는 병은? 또는 단순림에서 발생하기 어려운 병은?",
+    "answer_basis": "사용자 추가 확정",
+    "recalled_answer": "① 호두나무 탄저병(첫 번째 질문 후보)",
+    "variants": [
+      {
+        "question": "다음 중 중간기주 제거로 방제할 수 없는 병은?"
+      },
+      {
+        "question": "다음 중 단순림에서 발생하기 어려운 병은?"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "리지나뿌리썩음병 관련 문제",
+    "choices": [
+      "자낭포자의 발아 촉진 온도는 20~30℃이다.",
+      "소나무류 등 침엽수에 발생한다.",
+      "산불 등 토양이 가열된 지역에서 발생하기 쉽다.",
+      "토양 전염성 뿌리병이다."
+    ],
+    "answer": null,
+    "explanation": "Rhizina undulata(자낭균류)는 소나무류 등 침엽수 뿌리를 가해한다. 자낭포자는 약 35~45℃의 열 자극으로 발아가 촉진될 수 있으며 20~30℃를 열 자극 온도로 제시하는 것은 부적절하다. 산불·모닥불 자리와 관련되고 파상형 갈색 자실체를 형성한다. 조림 시 화재 이력 등을 고려한다.",
+    "excluded": true,
+    "flag": "미확정·개념 학습",
+    "review_note": "질문 방향 및 다른 보기 미확인. 제시 선택지는 검토용이며 채점하지 않음.",
+    "visual_required": false,
+    "images": [],
+    "kind": "review",
+    "source": "사용자 추가 복기(2026-12-14) / 기출문제_복원.pdf p.5 / Jalaluddin 1967; Wilson et al. 2025",
+    "topic": "리지나뿌리썩음병 관련 문제",
+    "answer_basis": "정답 미확정 — 채점 금지",
+    "recalled_answer": null,
+    "variants": [
+      {
+        "question": "리지나뿌리썩음병에 대한 설명으로 옳지 않은 것은?",
+        "status": "재구성 후보"
+      }
+    ]
+  }
+]
